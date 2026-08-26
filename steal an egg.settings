@@ -1,0 +1,72 @@
+-- [[ OBFUSCATED BY JOHN ]] --
+local _O = "John's Obfuscator Engine"
+local _V = {0, 16, 20, 24, 28, 32, 34, 36, 44, 45, 50, 60, 75, 80, 90, 110, 125, 140, 165, 170, 185, 220, 240, 245, 250, 255, 320, 360, 380, 400, 500, 520}
+local _S = function(b) local s = "" for i = 1, #b do s = s .. string.char(b[i]) end return s end
+local _G = function(g, c) return game:GetService(_S(g)) end
+local _L = _G({80, 108, 97, 121, 101, 114, 115}).LocalPlayer
+local _W = _G({87, 111, 114, 107, 115, 112, 97, 99, 101})
+local _C = _G({67, 111, 114, 101, 71, 117, 105})
+if _C:FindFirstChild(_S({83, 116, 101, 97, 108, 65, 110, 69, 103, 103, 85, 108, 116, 105, 109, 97, 116, 101, 65, 117, 116, 111})) then _C[_S({83, 116, 101, 97, 108, 65, 110, 69, 103, 103, 85, 108, 116, 105, 109, 97, 116, 101, 65, 117, 116, 111})]:Destroy() end
+local _E = Instance.new(_S({83, 99, 114, 101, 101, 110, 71, 117, 105})) _E.Name = _S({83, 116, 101, 97, 108, 65, 110, 69, 103, 103, 85, 108, 116, 105, 109, 97, 116, 101, 65, 117, 116, 111}) pcall(function() _E.Parent = _C end) if not _E.Parent then _E.Parent = _L:WaitForChild(_S({80, 108, 97, 121, 101, 114, 71, 117, 105})) end
+local _M = Instance.new(_S({70, 114, 97, 109, 101})) _M.Size = UDim2.new(0, _V[25], 0, _V[22]) _M.Position = UDim2.new(0.05, 0, 0.3, 0) _M.BackgroundColor3 = Color3.fromRGB(_V[2], _V[2], _V[3]) _M.BorderSizePixel = 0 _M.Active = true _M.Draggable = true _M.Parent = _E
+local _K = Instance.new(_S({85, 73, 67, 111, 114, 110, 101, 114})) _K.CornerRadius = UDim.new(0, 10) _K.Parent = _M
+local _T = Instance.new(_S({84, 101, 120, 116, 76, 97, 98, 101, 108})) _T.Size = UDim2.new(1, -40, 0, _V[10]) _T.Position = UDim2.new(0, 12, 0, 0) _T.BackgroundTransparency = 1 _T.Text = _S({65, 117, 116, 111, 32, 69, 103, 103, 32, 83, 116, 101, 97, 108, 101, 114, 32, 72, 117, 98}) _T.TextColor3 = Color3.fromRGB(_V[26], _V[21], _V[10]) _T.TextSize = 15 _T.Font = Enum.Font.SourceSansBold _T.TextXAlignment = Enum.TextXAlignment.Left _T.Parent = _M
+local _B = Instance.new(_S({84, 101, 120, 116, 66, 117, 116, 116, 111, 110})) _B.Size = UDim2.new(0, _V[5], 0, _V[5]) _B.Position = UDim2.new(1, -36, 0, 8) _B.BackgroundColor3 = Color3.fromRGB(_V[5], _V[5], _V[7]) _B.Text = "X" _B.TextColor3 = Color3.fromRGB(_V[26], _V[14], _V[14]) _B.Font = Enum.Font.SourceSansBold _B.TextSize = 14 _B.Parent = _M
+local _BC = Instance.new(_S({85, 73, 67, 111, 114, 110, 101, 114})) _BC.CornerRadius = UDim.new(0, 6) _BC.Parent = _B
+local _R = Instance.new(_S({84, 101, 120, 116, 66, 117, 116, 116, 111, 110})) _R.Size = UDim2.new(0, _V[9], 0, _V[9]) _R.BackgroundColor3 = Color3.fromRGB(_V[2], _V[2], _V[3]) _R.Text = "🥚" _R.TextSize = 22 _R.Visible = false _R.Parent = _E
+local _RC = Instance.new(_S({85, 73, 67, 111, 114, 110, 101, 114})) _RC.CornerRadius = UDim.new(0, 22) _RC.Parent = _R
+_B.MouseButton1Click:Connect(function() _M.Visible = false _R.Position = _M.Position _R.Visible = true end)
+_R.MouseButton1Click:Connect(function() _R.Visible = false _M.Visible = true end)
+local _BL = Instance.new(_S({70, 114, 97, 109, 101})) _BL.Size = UDim2.new(1, -20, 1, -60) _BL.Position = UDim2.new(0, 10, 0, _V[11]) _BL.BackgroundTransparency = 1 _BL.Parent = _M
+local _UL = Instance.new(_S({85, 73, 76, 105, 115, 116, 76, 97, 121, 111, 117, 116})) _UL.Padding = UDim.new(0, 10) _UL.SortOrder = Enum.SortOrder.LayoutOrder _UL.Parent = _BL
+local _FA = false
+local _KW = {{115,101,99,114,101,116}, {101,116,101,114,110,97,108}, {98,105,103}, {116,114,97,108,97,108,101,100,111,110}, {99,111,115,109,105,99}}
+local function _IE(o)
+    if not (o:IsA(_S({77, 111, 100, 101, 108})) or o:IsA(_S({66, 97, 115, 101, 80, 97, 114, 116})) or o:IsA(_S({77, 101, 115, 104, 80, 97, 114, 116}))) then return false end
+    local n = false local on = o.Name:lower()
+    for _, k in pairs(_KW) do if on:find(_S(k)) then n = true break end end
+    if not n then return false end
+    if o:FindFirstAncestorOfClass(_S({77, 111, 100, 101, 108})) and game:GetService(_S({80, 108, 97, 121, 101, 114, 115})):GetPlayerFromCharacter(o:FindFirstAncestorOfClass(_S({77, 111, 100, 101, 108}))) then return false end
+    if o.Parent and (o.Parent.Name:lower():find(_S({104, 111, 108, 100, 105, 110, 103})) or o.Parent.Name:lower():find(_S({99, 108, 97, 105, 109, 101, 100})) or o.Parent.Name:lower():find(_S({98, 97, 115, 101}))) then return false end
+    return true
+end
+local function _GB()
+    for _, f in pairs(_W:GetDescendants()) do
+        if f.Name == _L.Name or f.Name:lower():find(_L.Name:lower()) then
+            local d = f:FindFirstChild(_S({68, 101, 108, 105, 118, 101, 114, 121, 90, 111, 110, 101})) or f:FindFirstChildOfClass(_S({66, 97, 115, 101, 80, 97, 114, 116}))
+            if d then return d.CFrame end
+        end
+    end
+    return _W:FindFirstChild(_S({83, 112, 97, 119, 110, 76, 111, 99, 97, 116, 105, 111, 110})) and _W.SpawnLocation.CFrame or CFrame.new(0, 10, 0)
+end
+local function _HE()
+    local c = _L.Character if not c then return false end
+    for _, i in pairs(c:GetDescendants()) do if i.Name:lower():find(_S({101, 103, 103})) and not i:IsA(_S({72, 117, 109, 97, 110, 111, 105, 100})) then return true end end
+    return false
+end
+task.spawn(function()
+    while task.wait(0.5) do
+        if _FA then
+            local c = _L.Character local r = c and c:FindFirstChild(_S({72, 117, 109, 97, 110, 111, 105, 100, 82, 111, 111, 116, 80, 97, 114, 116}))
+            if r then
+                if _HE() then
+                    r.CFrame = _GB() + Vector3.new(0, 3, 0) task.wait(0.8)
+                else
+                    local te = nil
+                    for _, t in pairs(_W:GetDescendants()) do if _IE(t) then te = t:IsA(_S({77, 111, 100, 101, 108})) and (t:FindFirstChild(_S({72, 117, 109, 97, 110, 111, 105, 100, 82, 111, 111, 116, 80, 97, 114, 116})) or t:FindFirstChildOfClass(_S({66, 97, 115, 101, 80, 97, 114, 116}))) or t break end end
+                    if te then r.CFrame = te.CFrame + Vector3.new(0, 2, 0) task.wait(0.5) end
+                end
+            end
+        end
+    end
+end)
+local function _BT(t, dc, ac)
+    local button = Instance.new(_S({84, 101, 120, 116, 66, 117, 116, 116, 111, 110})) button.Size = UDim2.new(1, 0, 0, _V[10]) button.BackgroundColor3 = dc button.Text = t .. ": OFF" button.TextColor3 = Color3.fromRGB(_V[23], _V[23], _V[24]) button.Font = Enum.Font.SourceSansBold button.TextSize = 14 button.Parent = _BL
+    local bCorner = Instance.new(_S({85, 73, 67, 111, 114, 110, 101, 114})) bCorner.CornerRadius = UDim.new(0, 6) bCorner.Parent = button
+    button.MouseButton1Click:Connect(function()
+        _FA = not _FA
+        if _FA then button.Text = t .. ": ON" button.BackgroundColor3 = ac else button.Text = t .. ": OFF" button.BackgroundColor3 = dc end
+    end)
+end
+_BT(_S({65, 85, 84, 79, 32, 83, 84, 69, 65, 76, 32, 85, 76, 84, 82, 65, 32, 69, 71, 71, 83}), Color3.fromRGB(_V[4], _V[4], _V[8]), Color3.fromRGB(_V[10], _V[17], _V[12]))
+
